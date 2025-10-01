@@ -1,0 +1,31 @@
+{
+  "certID": "3_1759299710473_202051189",
+  "certificate_hash": "4d0702a074bb82f03eded2d1609b39303e7ba60f8e9e449e1b3606c901a4c832",
+  "canonical_data": {
+    "universityID": "TEST123",
+    "studentName": "Jitesh Kumar",
+    "rollNumber": null,
+    "courseName": "B.Tech",
+    "department": "DSAI",
+    "grade": 9.09,
+    "dateOfIssue": "2025-10-01",
+    "certID": "3_1759299710473_202051189"
+  },
+  "merkle_proof": [
+    {
+      "position": "right",
+      "hash": "43ec40e3494c9d263d3ec6052a12c7bca58a86d1269bc8258a00bbe5d14bc061"
+    },
+    {
+      "position": "left",
+      "hash": "01571cb135e32fd0f88e27096d2e9febf09478aa46ef94149bf166cf602b229f"
+    },
+    {
+      "position": "right",
+      "hash": "326c53e73c470fe7df5fbb58030deb2e4ac521ad97bfe7b1aff7a5333ce38e28"
+    }
+  ],
+  "source_file": "3_1759299710473_202051189.pdf",
+  "timestamp": "2025-10-01T11:52:18.808799",
+  "transactionID": "tx_20251001115221"
+}

@@ -1,0 +1,23 @@
+{
+  "certID": "5_1759299710478_854322322",
+  "certificate_hash": "326c53e73c470fe7df5fbb58030deb2e4ac521ad97bfe7b1aff7a5333ce38e28",
+  "canonical_data": {
+    "universityID": "TEST123",
+    "studentName": "Mukesh Kumar",
+    "rollNumber": null,
+    "courseName": "B.Tech",
+    "department": "DSAI",
+    "grade": 9.09,
+    "dateOfIssue": "2025-10-01",
+    "certID": "5_1759299710478_854322322"
+  },
+  "merkle_proof": [
+    {
+      "position": "left",
+      "hash": "1a63461d7d956289706e38b43ee7186856e8b793677efc5b8d64bb937f02f2be"
+    }
+  ],
+  "source_file": "5_1759299710478_854322322.pdf",
+  "timestamp": "2025-10-01T11:52:21.458736",
+  "transactionID": "tx_20251001115221"
+}

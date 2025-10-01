@@ -1,0 +1,177 @@
+{
+  "TEST123": {
+    "schemaVersion": "2.0",
+    "universityName": "Test University",
+    "certificateType": "degree",
+    "textPatterns": {
+      "nameLabel": "Name — ",
+      "rollLabel": "Roll no. — ",
+      "courseLabel": "Course — ",
+      "departmentLabel": "Department — ",
+      "gradeLabel": "Grade — ",
+      "fieldSeparator": " — ",
+      "lineSeparator": "\n"
+    },
+    "extractionRules": {
+      "studentName": {
+        "searchAfter": "Name — ",
+        "endAt": "\n",
+        "required": true,
+        "trim": true,
+        "type": "string"
+      },
+      "rollNumber": {
+        "searchAfter": "Roll no. — ",
+        "endAt": "\n",
+        "required": true,
+        "trim": true,
+        "type": "string"
+      },
+      "courseName": {
+        "searchAfter": "Course — ",
+        "endAt": "\n",
+        "required": true,
+        "trim": true,
+        "type": "string"
+      },
+      "department": {
+        "searchAfter": "Department — ",
+        "endAt": "\n",
+        "required": true,
+        "trim": true,
+        "type": "string"
+      },
+      "grade": {
+        "searchAfter": "Grade — ",
+        "endAt": "\n",
+        "required": true,
+        "trim": true,
+        "type": "number"
+      }
+    },
+    "fields": [
+      {
+        "name": "studentName",
+        "type": "string",
+        "required": true,
+        "regex": "^[A-Za-z\\s]+$",
+        "description": "Full name of the student"
+      },
+      {
+        "name": "universityID",
+        "type": "string",
+        "required": true,
+        "regex": "^[A-Z0-9]+$",
+        "description": "University identifier",
+        "defaultValue": "TEST123"
+      },
+      {
+        "name": "rollNumber",
+        "type": "string",
+        "required": true,
+        "regex": "^\\d{9}$",
+        "description": "Student roll number"
+      },
+      {
+        "name": "courseName",
+        "type": "string",
+        "required": true,
+        "description": "Name of the course completed"
+      },
+      {
+        "name": "department",
+        "type": "string",
+        "required": true,
+        "description": "Department name"
+      },
+      {
+        "name": "grade",
+        "type": "number",
+        "required": true,
+        "min": 0,
+        "max": 10,
+        "description": "Final grade achieved"
+      },
+      {
+        "name": "dateOfIssue",
+        "type": "date",
+        "required": true,
+        "format": "YYYY-MM-DD",
+        "description": "Date when certificate was issued",
+        "defaultValue": "2025-10-01"
+      }
+    ],
+    "canonicalOrder": [
+      "universityID",
+      "studentName",
+      "rollNumber",
+      "courseName",
+      "department",
+      "grade",
+      "dateOfIssue"
+    ]
+  },
+  "UNIV456": {
+    "schemaVersion": "1.0",
+    "universityName": "Technology University",
+    "certificateType": "degree",
+    "fields": [
+      {
+        "name": "universityID",
+        "type": "string",
+        "required": true,
+        "regex": "^UNIV\\d{3}$",
+        "position": "header",
+        "description": "University identifier"
+      },
+      {
+        "name": "studentName",
+        "type": "string",
+        "required": true,
+        "regex": "^[A-Za-z\\s]+$",
+        "position": "top",
+        "description": "Full name of the student"
+      },
+      {
+        "name": "rollNumber",
+        "type": "string",
+        "required": true,
+        "regex": "^TU\\d{6}$",
+        "position": "body",
+        "description": "Student roll number"
+      },
+      {
+        "name": "courseName",
+        "type": "string",
+        "required": true,
+        "position": "body",
+        "description": "Name of the course completed"
+      },
+      {
+        "name": "grade",
+        "type": "number",
+        "required": true,
+        "min": 0,
+        "max": 10,
+        "position": "body",
+        "description": "Final grade achieved"
+      },
+      {
+        "name": "dateOfIssue",
+        "type": "date",
+        "required": true,
+        "format": "YYYY-MM-DD",
+        "position": "bottom",
+        "description": "Date when certificate was issued"
+      }
+    ],
+    "canonicalOrder": [
+      "rollNumber",
+      "studentName",
+      "courseName",
+      "grade",
+      "dateOfIssue",
+      "universityID"
+    ]
+  }
+}
